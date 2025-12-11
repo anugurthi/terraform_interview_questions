@@ -1,13 +1,14 @@
-### 101 Terraform Interview Questions (2025)
+## 101 Terraform Interview Questions (2026)
 
-Curated, straight-to-the-point, and original. Updated for Terraform 1.x, Terraform Cloud/Enterprise, OpenTofu, and modern practices.
+Sharp, original, and up-to-date for Terraform 1.x, Terraform Cloud/Enterprise, and OpenTofu.
 
-- Top 20 Must-Know: A quick cram section at the top for fast review
-- Full Q&A: 101 concise questions and answers, standardized formatting
-- Snippets Appendix: Handy copy-paste HCL examples (backend, providers, lifecycle, etc.)
+- Top 20 quick cram at the top
+- 101 bold Q&A with code-block answers
+- Snippets appendix with practical HCL
 
-Open the full list here: `terraform_interview_questions.md`
+Open the full list:
+- [terraform_interview_questions.md](./terraform_interview_questions.md)
 
-If this helps you, please follow my GitHub and star this repo — your support motivates more updates!
-
-Updated: December 2025
+Support the project:
+- Follow: [github.com/anugurthi](https://github.com/anugurthi)
+- Star: [github.com/anugurthi/terraform_interview_questions](https://github.com/anugurthi/terraform_interview_questions)
